@@ -1,0 +1,6 @@
+{
+  "name": "Maths Challenge",
+  "description": "Interactive 3D-styled mathematics learning and challenge game for Classes 1-12 with English and Hindi support, verified practice questions, challenge levels, exams, puzzles, leaderboards, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
